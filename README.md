@@ -14,14 +14,18 @@ Welcome to my professional data science and machine learning engineering portfol
 
 Explore my core technical projects hosted on GitHub:
 
-1. **[R6 Esports Analytics & AI-Driven Coaching Platform](https://github.com/Amlenk/siege-analytics-coach)**: A full-stack Streamlit application utilizing Ubisoft APIs, Pandas, and LLMs to fetch player statistics and generate automated tactical coaching strategies.
-2. **[SAP S/4HANA Intelligent Procurement & Demand Orchestrator](https://github.com/Amlenk/sap-s4hana-procurement-orchestrator)**: An enterprise-grade AI pipeline combining a PyTorch attention-based quantile demand LSTM, a local legal RAG contract parser, and simulated FastAPI S/4HANA OData PO replenishment APIs.
-3. **[AetherSens | Pro Mouse Sensitivity Converter](https://github.com/Amlenk/aethersens-converter)**: An elite esports spatial utility integrating an interactive HTML5 Canvas simulator and the Google Antigravity SDK to optimize telemetry translations with 1:1 precision.
-4. **[Delhi LST Bayesian Analysis](https://github.com/Amlenk/delhi-bayesian-lst)**: A PyMC Bayesian regression analysis modeling decadal thermal anomalies in Delhi NCR using a NUTS sampler.
-5. **[Raw Accel Stabilizer Configuration](https://github.com/Amlenk/raw-accel-config)**: A custom mathematical input velocity acceleration stabilizer designed to absorb high-frequency sensor quantization noise spikes from 2000Hz polling rate telemetry.
+1. **[Nassau Candy Factory Reallocation & Shipping Optimizer](https://github.com/Amlenk/nassau-candy-optimization)**: Supply-chain decision system that predicts shipping lead time, simulates moving each product to each of 5 factories, and ranks moves by speed vs. profit with risk flags. [Live app](https://candyoptimizationamlenk.streamlit.app/)
+2. **[European Banking Churn Analytics](https://github.com/Amlenk/european-banking-churn-analytics)**: Customer segmentation and calibrated LightGBM + SHAP churn modelling with ROI-based retention thresholds. [Live app](https://european-banking-churn-analytics-4cqckjnpxsxjgsoedfumfp.streamlit.app/)
+3. **[Clinical Readmission Predictor](https://github.com/Amlenk/clinical-readmission-predictor)**: MSc thesis. 30-day readmission risk with Keras 3, Optuna and SHAP, served as a Streamlit triage app. [Live app](https://readmission-risk-aman.streamlit.app/)
+4. **[Dublin Bikes Forecast](https://github.com/Amlenk/dublin-bikes-forecast)**: Live one-hour-ahead bike availability forecasts from a Dockerized FastAPI service with an unattended data pipeline into Postgres. [Live demo](https://dublin-bikes-forecast.onrender.com)
+5. **[SAP S/4HANA Intelligent Procurement & Demand Orchestrator](https://github.com/Amlenk/sap-s4hana-procurement-orchestrator)**: PyTorch attention-based quantile demand LSTM, a local RAG contract parser, and simulated FastAPI S/4HANA OData PO replenishment APIs.
+6. **[ChronosFail](https://github.com/Amlenk/chronosfail)**: Deep survival analysis (DeepSurv, PyTorch) for predictive maintenance, served via FastAPI.
+7. **[R6 Esports Analytics & AI-Driven Coaching Platform](https://github.com/Amlenk/siege-analytics-coach)**: Serverless FastAPI app on Vercel that pulls player statistics and generates LLM coaching plans. [Live app](https://siege-analytics-coach.vercel.app)
+8. **[Delhi LST Bayesian Analysis](https://github.com/Amlenk/delhi-bayesian-lst)**: PyMC Bayesian regression modelling decadal thermal anomalies in Delhi NCR with a NUTS sampler.
 
 ## 📞 Contact Information
 
 * **Email:** [amanlenka97@gmail.com](mailto:amanlenka97@gmail.com)
 * **Phone:** +91 9003741343
-* **LinkedIn:** *[Add your LinkedIn profile URL once live]*
+* **LinkedIn:** [linkedin.com/in/amanlenka](https://www.linkedin.com/in/amanlenka/)
+* **Portfolio:** [amlenk.github.io](https://amlenk.github.io)
