@@ -1,8 +1,10 @@
 # Aman Lenka - Professional Portfolio & Executive Resume
 
-Welcome to my professional data science and machine learning engineering portfolio. This repository hosts my live executive resume, calibrated for Data & AI consulting practices.
+Welcome to my professional data science and machine learning engineering portfolio. This repository hosts my live executive resume, for Data Scientist and ML roles across India (on-site, hybrid or remote).
 
 👉 **View My Live Resume:** [https://amlenk.github.io/resume/](https://amlenk.github.io/resume/)
+
+📄 **Download PDF:** [Aman_Lenka_Resume_Data_Scientist.pdf](https://amlenk.github.io/resume/Aman_Lenka_Resume_Data_Scientist.pdf)
 
 ## 🚀 Professional Profile
 

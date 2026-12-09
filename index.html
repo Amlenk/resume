@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aman Lenka - Data & AI Consultant Resume</title>
+  <title>Aman Lenka - Data Scientist Resume</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -289,6 +289,11 @@
       font-size: 9.5pt;
       transition: background 0.15s ease;
     }
+    a.control-btn { text-decoration: none; display: inline-block; margin-left: 8px; }
+    .item-subtitle a, .links a { color: var(--accent-color); text-decoration: underline; }
+    .tech { font-size: 8.5pt; color: var(--secondary-color); font-style: italic; margin-bottom: 0.8mm; }
+    .item-header { gap: 4mm; }
+    .item-date { white-space: nowrap; }
     .control-btn:hover {
       background: #1d4ed8;
     }
@@ -303,80 +308,84 @@
 
   <!-- BROWSER ONLY CONTROLS -->
   <div class="control-bar">
-    <div style="font-size: 10pt; font-weight: 500;">📄 Print Preview | Amlenk GitHub Portfolio Calibrated PDF Output</div>
-    <button class="control-btn" onclick="window.print()">Print / Save as PDF</button>
+    <div style="font-size: 10pt; font-weight: 500;">📄 Aman Lenka · Resume</div>
+    <div>
+      <a class="control-btn" href="Aman_Lenka_Resume_Data_Scientist.pdf" download>Download PDF</a>
+      <button class="control-btn" onclick="window.print()">Print</button>
+    </div>
   </div>
 
   <!-- PAGE 1 -->
   <div class="resume-page">
     <header>
       <h1>Aman Lenka</h1>
-      <div class="subtitle">Data & AI Consultant</div>
+      <div class="subtitle">Data Scientist | Machine Learning | Generative AI</div>
       <div class="contact-info">
-        <span>Gurgaon, Haryana</span>
+        <span>Gurgaon, India</span>
         <span>+91 9003741343</span>
         <span><a href="mailto:amanlenka97@gmail.com">amanlenka97@gmail.com</a></span>
-        <span><a href="https://github.com/Amlenk" target="_blank">github.com/Amlenk</a></span>
         <span><a href="https://www.linkedin.com/in/amanlenka/" target="_blank">linkedin.com/in/amanlenka</a></span>
+        <span><a href="https://github.com/Amlenk" target="_blank">github.com/Amlenk</a></span>
+      </div>
+      <div class="contact-info" style="margin-top:1mm">
+        <span>Portfolio and live demos: <a href="https://amlenk.github.io/" target="_blank">&nbsp;amlenk.github.io</a></span>
+        <span>Open to on-site, hybrid and remote roles across India</span>
       </div>
     </header>
 
     <section>
       <h2>Professional Summary</h2>
       <div class="summary-text">
-        Analytical and results-driven Data & AI professional with a solid engineering background and an MSc in Data Analytics from the National College of Ireland. Specialized in productionizing deep learning forecast engines, computer vision filters, and Generative AI coaching systems. Expert at leveraging state-of-the-art Agentic AI developer tools (Google Antigravity 2.0, Claude Code) to build web systems, automate code generation, and scale complex data pipelines. Proven track record of executing high-impact, real-world projects, including securing competitive research grants for clinically validated medical diagnostics and deploying real-time API integrations. Actively seeking to leverage multidisciplinary AI capabilities, automated analytics, and advanced predictive modeling as a Consultant within Deloitte South Asia's Data & AI practice.
+        Data Scientist (MSc Data Analytics, NCI Dublin) building end-to-end machine learning systems in Python and SQL, from feature engineering to deployed APIs. Work spans time-series forecasting, survival analysis, clinical risk prediction and NLP/RAG-based generative AI (Claude API, Gemini, AWS Bedrock). Shipped a live forecasting service that beats a persistence baseline by 22.5% MAE. Currently a Data Science Intern at Unified Mentor.
       </div>
     </section>
 
     <section>
-      <h2>Work Experience</h2>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skills-row"><span class="skills-category">Machine Learning</span><span class="skills-values">Gradient Boosting (LightGBM, scikit-learn), Deep Learning (PyTorch, Keras), Time-Series Forecasting, Survival Analysis (DeepSurv, Cox PH), Customer Segmentation &amp; Clustering, Churn Modelling, Computer Vision (OpenCV)</span></div>
+        <div class="skills-row"><span class="skills-category">Statistics &amp; Modelling</span><span class="skills-values">Applied Statistics, Bayesian Modelling (PyMC), Hyperparameter Optimisation (Optuna), Explainable AI (SHAP), Probability Calibration, Cross-Validation &amp; Leakage Control</span></div>
+        <div class="skills-row"><span class="skills-category">Generative AI, LLMs &amp; NLP</span><span class="skills-values">RAG Pipelines, NLP &amp; Document Information Extraction, Claude API, AWS (Amazon Bedrock), Gemini, Prompt Engineering, LLM Output Evaluation, Hallucination Mitigation, Agentic Workflows</span></div>
+        <div class="skills-row"><span class="skills-category">Data &amp; MLOps</span><span class="skills-values">Python (pandas, NumPy, scikit-learn), SQL (PostgreSQL, MySQL), Data Pipelines &amp; ETL, FastAPI, Docker, Git, GitHub Actions (CI/CD), pytest, Render</span></div>
+        <div class="skills-row"><span class="skills-category">Visualisation &amp; BI</span><span class="skills-values">Tableau, Power BI, Streamlit dashboards</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">Trainee – Networking & Telecommunications</span>
-            <span class="item-subtitle">| Bharti Airtel Ltd.</span>
+            <span class="item-title">Data Science Intern</span>
+            <span class="item-subtitle">| Unified Mentor</span>
           </div>
-          <span class="item-date">Jun 2018 – Jul 2018</span>
+          <span class="item-date">Remote | Dec 2026 – Present</span>
         </div>
+        
         <ul>
-          <li>Analyzed high-volume network telemetry and operational performance metrics to identify data routing bottlenecks, improving data-driven network optimization strategies.</li>
-          <li>Gained hands-on exposure to enterprise-scale telecom databases and performance monitoring dashboards, translating raw infrastructure logs into actionable operational insights.</li>
-          <li>Completed advanced training in LTE/5G network architectures, focusing on data switching center operations and high-availability data flow configurations.</li>
+          <li>Building a factory reallocation and shipping optimisation recommendation system for a US candy distributor, modelling factory–product assignments to cut shipping cost and lead time.</li>
+          <li>Running customer segmentation and churn pattern analysis on 10,000 European retail-banking customers, finding that German customers churn at 32%, about double the rate in France and Spain.</li>
+          <li>Built a calibrated LightGBM churn model reaching <strong>0.86 ROC-AUC</strong> and <strong>0.70 PR-AUC</strong> (vs a 0.20 base rate) on out-of-fold predictions, with SHAP drivers and ROI-based retention targeting in a 5-tab Streamlit dashboard (<a href="https://european-banking-churn-analytics-4cqckjnpxsxjgsoedfumfp.streamlit.app/" target="_blank">Live demo</a> · <a href="https://github.com/Amlenk/european-banking-churn-analytics" target="_blank">GitHub</a>).</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Applied AI & Hardware-Software Projects</h2>
-      
+      <h2>Featured Projects</h2>
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">VeinXplore – Medical Device Innovation</span>
-            <span class="item-subtitle">| Founder & Lead Engineer</span>
+            <span class="item-title">Dublin Bikes: Live ML Forecasting Service</span>
+            <span class="item-subtitle">| <a href="https://github.com/Amlenk/dublin-bikes-forecast" target="_blank">GitHub</a> · <a href="https://dublin-bikes-forecast.onrender.com/" target="_blank">Live demo</a></span>
           </div>
-          <span class="item-date">Mar 2018 – Jan 2019</span>
+          <span class="item-date">Production Deployment | 2026</span>
         </div>
+        <div class="tech">Python, scikit-learn (Gradient Boosting), FastAPI, Docker, Neon PostgreSQL, Render, GitHub Actions (CI/CD)</div>
         <ul>
-          <li>Designed and built a low-cost medical imaging device using Raspberry Pi, OpenCV, and infrared camera arrays to visualize subcutaneous veins in real time.</li>
-          <li>Secured a competitive <strong>1,00,000 INR research grant</strong> from VITTBI against 200+ proposals; led a cross-functional engineering team of 4 through the complete product lifecycle.</li>
-          <li>Deployed real-time computer vision and image processing filters in Python to optimize contrast-to-noise ratios, successfully validating the device in clinical trials at Aravind Eye Hospital.</li>
-          <li>Conducted manufacturing optimization that reduced device production costs by <strong>73%</strong> compared to commercial alternatives while maintaining clinical-grade accuracy.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <div>
-            <span class="item-title">Low-Cost Slit Lamp for Corneal Diagnostics</span>
-            <span class="item-subtitle">| Research Intern</span>
-          </div>
-          <span class="item-date">May 2018 – Jun 2018</span>
-        </div>
-        <ul>
-          <li>Co-developed a functional corneal topography imaging prototype submitted to UNICEF for a <strong>100K USD</strong> international project grant evaluation.</li>
-          <li>Engineered a servo-controlled imaging system integrating a Raspberry Pi camera module, utilizing computer vision algorithms in Python to extract corneal surface curvature data.</li>
-          <li>Conducted comparative data analysis demonstrating a <strong>65% diagnostic cost reduction</strong> compared to traditional clinical slit lamps without compromising medical diagnostic fidelity.</li>
+          <li>Architected a live forecasting microservice (Dockerised FastAPI on Render) that predicts one-hour-ahead bike availability for a Dublin station, fed by live snapshots of all 114 stations.</li>
+          <li>Trained a gradient-boosting model that cut MAE by <strong>22.5%</strong> (1.62 vs 2.08) against a persistence baseline on a two-week held-out window.</li>
+          <li>Built an unattended cloud ETL data pipeline (GitHub Actions → Neon Postgres) that ingests fresh data every 30 minutes, plus a 1.88M-row historical backfill.</li>
+          <li>Guaranteed train–serve parity and leakage resistance by committing golden baseline metrics to Git before each deploy; 34 pytest tests run in CI.</li>
         </ul>
       </div>
     </section>
@@ -385,151 +394,146 @@
   <!-- PAGE 2 -->
   <div class="resume-page">
     <section>
-      <h2>Applied AI & Hardware-Software Projects (Continued)</h2>
-      
-      <div class="item" style="margin-top: 1mm;">
+      <h2>Featured Projects (Continued)</h2>
+      <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">Clinical Predictive Analytics & Patient Readmission Optimizers</span>
-            <span class="item-subtitle">| MSc Thesis Project | National College of Ireland</span>
+            <span class="item-title">Clinical Predictive Analytics: 30-Day Hospital Readmission (MSc Thesis)</span>
+            <span class="item-subtitle">| <a href="https://github.com/Amlenk/clinical-readmission-predictor" target="_blank">GitHub</a> · <a href="https://readmission-risk-aman.streamlit.app/" target="_blank">Live demo</a></span>
           </div>
-          <span class="item-date">Dec 2024 – Present</span>
+          <span class="item-date">NCI Dublin | 2024 – 2025</span>
         </div>
+        <div class="tech">Keras 3 (PyTorch backend), Optuna, SHAP, Streamlit, scikit-learn</div>
         <ul>
-          <li>Developed a <strong>Keras 3 deep neural network</strong> with a <strong>PyTorch backend</strong> to predict 30-day patient readmissions, utilizing <strong>Optuna (TPE Sampler)</strong> for Bayesian hyperparameter optimization to achieve <strong>62.28% out-of-fold accuracy</strong> and <strong>0.6613 AUC-ROC</strong>.</li>
-          <li>Engineered 13 domain-specific clinical features (e.g., daily medication intensity, comorbidity index, therapy intensification) <em>prior</em> to scaling, boosting model accuracy by <strong>0.54%</strong> and AUC by <strong>0.0033</strong> over the baseline network.</li>
-          <li>Integrated <strong>Explainable AI (SHAP KernelExplainer)</strong> to extract global and patient-specific Shapley values, rendering interactive risk-factor waterfall explanations.</li>
-          <li>Built and deployed an interactive <strong>Streamlit web application</strong> importing the training pipeline's exact preprocessing logic to prevent feature drift and serve real-time clinical triage risk scores.</li>
-          <li>Compared optimized deep models against traditional baselines including Random Forest, XGBoost, and Logistic Regression using <strong>Stratified 5-Fold Cross-Validation</strong>.</li>
+          <li>Built a deep neural network for 30-day readmission risk on real-world hospital records, reaching <strong>0.66 AUC-ROC</strong> after Optuna (TPE) tuning, outperforming logistic regression, random forest and XGBoost baselines in a domain where published readmission models typically score 0.60 to 0.70.</li>
+          <li>Engineered 13 clinical features (comorbidity indices, medication intensity) that improved discrimination over baselines.</li>
+          <li>Delivered per-patient SHAP explanations in a Streamlit triage tool that reuses the training preprocessing and checks saved artefacts against it at startup, so serving cannot drift from training.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">ChronosFail: Deep Time-to-Event Survival Analysis</span>
+            <span class="item-subtitle">| <a href="https://github.com/Amlenk/chronosfail" target="_blank">GitHub</a></span>
+          </div>
+          <span class="item-date">Independent | 2025</span>
+        </div>
+        <div class="tech">PyTorch, DeepSurv, FastAPI, Docker</div>
+        <ul>
+          <li>Implemented a deep Cox proportional-hazards model in PyTorch that predicts remaining-useful-life distributions.</li>
+          <li>Generated 200 simulated engine-degradation histories with right-censoring, rolling-window sensor features and a Kaplan–Meier baseline.</li>
+          <li>Packaged inference as a containerised FastAPI service returning low-latency survival probability curves.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Enterprise Procurement Demand Forecasting &amp; Contract RAG</span>
+            <span class="item-subtitle">| <a href="https://github.com/Amlenk/sap-s4hana-procurement-orchestrator" target="_blank">GitHub</a></span>
+          </div>
+          <span class="item-date">Independent | 2025 – 2026</span>
+        </div>
+        <div class="tech">PyTorch, Attention LSTM, scikit-learn (TF-IDF), FastAPI, SAP S/4HANA Simulator</div>
+        <ul>
+          <li>Designed an attention-based LSTM for multi-horizon quantile demand forecasts (P10/P50/P90) trained with pinball loss on 3 years of simulated daily demand to size safety stock.</li>
+          <li>Built an NLP/RAG pipeline (TF-IDF retrieval and rule-based extraction) over supply contracts that extracts volume-discount tiers, SLAs and lead-time constraints for buyers.</li>
+          <li>Served forecasts and contract terms through FastAPI endpoints connected to a simulated SAP S/4HANA environment.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Advanced Data Science & Machine Learning Projects</h2>
-      
+      <h2>Research &amp; Early Experience</h2>
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">ChronosFail: Deep Time-to-Event Survival Analysis</span>
-            <span class="item-subtitle">| Independent Machine Learning Engineer</span>
+            <span class="item-title">Lead Project Researcher – Medical Imaging (VeinXplore)</span>
+            <span class="item-subtitle">| VIT Technology Business Incubator (VIT-TBI)</span>
           </div>
-          <span class="item-date">Active</span>
+          <span class="item-date">Vellore, India | Mar 2018 – Jan 2019</span>
         </div>
+        
         <ul>
-          <li>Architected a PyTorch-based DeepSurv (Deep Cox Proportional Hazards Neural Network) model to predict continuous asset failure probability distributions over time, replacing reactive point-in-time classification.</li>
-          <li>Engineered an end-to-end data pipeline processing simulated turbofan sensor channels, generating rolling features and censoring indicators into high-performance Parquet stores.</li>
-          <li>Trained a Multi-Layer Proportional Likelihood Neural Network yielding a <strong>Concordance Index (C-Index) &gt; 0.82</strong> and deployed the model as a production FastAPI service providing real-time prognostic RUL predictions.</li>
-          <li>Authored a robust validation suite with PyTest, executing automated unit tests on data features, model weights, and API endpoints.</li>
+          <li>Won 2nd place among 200+ proposals at a university Makeathon and secured a <strong>₹1,00,000</strong> prototype research grant.</li>
+          <li>Led a 4-person team building a low-cost vein-visualisation device with Raspberry Pi and near-infrared arrays.</li>
+          <li>Implemented real-time OpenCV contrast enhancement and validated imaging performance at Aravind Eye Hospital.</li>
         </ul>
       </div>
-
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">R6 Esports Analytics & AI-Driven Coaching Platform</span>
-            <span class="item-subtitle">| Independent Data Scientist | <a href="https://siege-analytics-coach.vercel.app" target="_blank" style="text-decoration: underline; color: var(--accent-color);">Live Portal</a></span>
+            <span class="item-title">Research Intern – Corneal Diagnostics (Biomedical Imaging)</span>
+            <span class="item-subtitle">| Alfaleus Technology Pvt Ltd</span>
           </div>
-          <span class="item-date">Active</span>
+          <span class="item-date">Vellore, India | May 2018 – Jun 2018</span>
         </div>
+        
         <ul>
-          <li>Developed and deployed a serverless Python <strong>FastAPI</strong> application hosted on <strong>Vercel</strong>, integrating custom tracking scripts to log user interactions and monitor conversion funnels in real time.</li>
-          <li>Engineered an <strong>AI Coach module (<code>ai_coach.py</code>)</strong> utilizing cognitive frameworks to analyze map layouts, playstyles, and pick/win ratios, generating strategic coaching guides.</li>
+          <li>Co-developed a corneal topography imaging prototype submitted for a $100K international grant evaluation, building a servo-controlled camera rig in Python to extract corneal curvature metrics.</li>
         </ul>
       </div>
-
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">SAP S/4HANA Intelligent Procurement & Demand Orchestrator</span>
-            <span class="item-subtitle">| Independent Machine Learning Engineer</span>
+            <span class="item-title">Telecom Data Intern</span>
+            <span class="item-subtitle">| Bharti Airtel Ltd.</span>
           </div>
-          <span class="item-date">Active</span>
+          <span class="item-date">Gurgaon, India | Jun 2018 – Jul 2018</span>
         </div>
+        
         <ul>
-          <li>Designed a PyTorch Attention-based Encoder-Decoder LSTM predicting multi-horizon quantile demand (P<sub>10</sub>, P<sub>50</sub>, P<sub>90</sub>), optimizing Pinball Loss to dynamically set safety-stock thresholds.</li>
-          <li>Engineered a local RAG NLP pipeline parsing unstructured SEC legal contract PDFs (TF-IDF + Cosine Similarity) to extract volume discount pricing tiers, supplier constraints, and SLA lead times.</li>
-          <li>Deployed a sourcing planner and a FastAPI S/4HANA OData simulator (`API_PURCHASEORDER_PROCESS_SRV`) serving real-time Purchase Order replenishments based on stock deficit triggers.</li>
-          <li>Built a glassmorphic control room dashboard visualizing live uncertainty bands and streaming asynchronous agent execution logs.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <div>
-            <span class="item-title">Delhi NCR Land Surface Temperature (LST) Bayesian Trend Modeling</span>
-            <span class="item-subtitle">| Independent Data Scientist</span>
-          </div>
-          <span class="item-date">Active</span>
-        </div>
-        <ul>
-          <li>Utilized <strong>Markov Chain Monte Carlo (MCMC)</strong> sampling via <strong>PyMC</strong> to build decadal land surface temperature trend models from satellite thermal telemetry.</li>
-          <li>Executed sequential No-U-Turn Sampler (NUTS) over 2,000 draws to generate forward probabilistic forecasts with 94% High-Density Intervals (HDI).</li>
+          <li>Analysed high-volume network telemetry and operational logs to locate routing bottlenecks in enterprise networks.</li>
         </ul>
       </div>
     </section>
 
-    <div class="edu-grid">
-      <section>
-        <h2>Education</h2>
-        <div class="item" style="margin-bottom: 2.5mm;">
-          <div class="item-header" style="margin-bottom: 0.5mm;">
-            <span class="item-title" style="font-size: 9.5pt;">MSc in Data Analytics</span>
-            <span class="item-date" style="font-size: 8.5pt;">2024 – 2025</span>
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Master of Science in Data Analytics (QQI Level 9, 90 ECTS)</span>
+            <span class="item-subtitle">| National College of Ireland</span>
           </div>
-          <div style="font-size: 8.5pt; color: #475569; font-weight: 500; line-height: 1.3;">
-            National College of Ireland, Dublin<br>
-            Focus: GenAI, Deep Learning, Statistics, BI<br>
-            90 ECTS Credits (QQI Level 9)
-          </div>
+          <span class="item-date">Dublin, Ireland | 2024 – 2025</span>
         </div>
-        <div class="item" style="margin-bottom: 0;">
-          <div class="item-header" style="margin-bottom: 0.5mm;">
-            <span class="item-title" style="font-size: 9.5pt;">B.Tech in Electronics & Comm.</span>
-            <span class="item-date" style="font-size: 8.5pt;">2015 – 2019</span>
-          </div>
-          <div style="font-size: 8.5pt; color: #475569; font-weight: 500; line-height: 1.3;">
-            VIT Vellore, Tamil Nadu, India<br>
-            CGPA: 8.16 / 10 (Distinction)<br>
-            Focus: Data Structures, DSP, Stats
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Certifications</h2>
-        <div class="certifications-list">
-          <div class="cert-item">🛡️ <strong>Google AI Fundamentals</strong> — Google</div>
-          <div class="cert-item">🤖 <strong>Building with Google Antigravity 2.0, Claude Code, Agentic workflows</strong> — Anthropic</div>
-          <div class="cert-item">🎓 <strong>MSc in Data Analytics (QQI Level 9)</strong></div>
-        </div>
-      </section>
-    </div>
-
-    <section style="margin-bottom: 0; margin-top: 3mm;">
-      <h2>Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skills-row">
-          <span class="skills-category">Machine Learning & AI</span>
-          <span class="skills-values">Deep Survival Analysis (DeepSurv, Cox hazards), Deep Learning (LSTMs, PyTorch backend), Generative AI (LLMs, Google Antigravity 2.0, Claude Code, Agentic workflows), Computer Vision (OpenCV), Bayesian Statistics (PyMC, MCMC NUTS)</span>
-        </div>
-        <div class="skills-row">
-          <span class="skills-category">Programming & Data</span>
-          <span class="skills-values">Python (pandas, NumPy, scikit-learn, PyMC, PyTorch, Keras 3, PySpark), SQL (PostgreSQL, MySQL, SQLite), FastAPI</span>
-        </div>
-        <div class="skills-row">
-          <span class="skills-category">Data Visualization & BI</span>
-          <span class="skills-values">Power BI, Tableau, Streamlit, Matplotlib, Seaborn, Plotly</span>
-        </div>
-        <div class="skills-row">
-          <span class="skills-category">Modern Web & Deployment</span>
-          <span class="skills-values">React, Vite, Next.js (Familiar), Vercel, HTML5, CSS3, TailwindCSS</span>
-        </div>
-        <div class="skills-row">
-          <span class="skills-category">Tools & Environments</span>
-          <span class="skills-values"><strong>Google Antigravity SDK</strong>, <strong>PyTest</strong>, Git, Docker, VS Code, Jupyter, Flask</span>
-        </div>
+        
+        <ul>
+          <li>Focus: Deep Learning, Generative AI, Scalable ML, Bayesian Modelling, Advanced Statistics</li>
+        </ul>
       </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Master of Engineering (Mechatronics) – discontinued due to family circumstances</span>
+            <span class="item-subtitle">| The University of Melbourne</span>
+          </div>
+          <span class="item-date">Melbourne, Australia | Feb 2020 – Aug 2022</span>
+        </div>
+        
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Bachelor of Technology in Electronics &amp; Communication Engineering</span>
+            <span class="item-subtitle">| Vellore Institute of Technology (VIT)</span>
+          </div>
+          <span class="item-date">Vellore, India | 2015 – 2019</span>
+        </div>
+        
+        <ul>
+          <li>Core coursework: Data Structures &amp; Algorithms, Digital Signal Processing, Probability &amp; Applied Statistics</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <h2>Certifications</h2>
+      <ul>
+        <li><a href="https://www.coursera.org/account/accomplishments/records/F7RNNED6PLLT" target="_blank">AI Fundamentals and the Cloud</a> – Amazon Web Services (Coursera)</li>
+        <li><a href="https://coursera.org/share/faead0fd1d19090fb150b31fd64b8a2d" target="_blank">AI Fundamentals</a> – Google (Coursera)</li>
+        <li>Building with the Claude API – Anthropic (Coursera)</li>
+      </ul>
     </section>
   </div>
 
