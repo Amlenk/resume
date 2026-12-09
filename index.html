@@ -293,6 +293,7 @@
     .item-subtitle a, .links a { color: var(--accent-color); text-decoration: underline; }
     .tech { font-size: 8.5pt; color: var(--secondary-color); font-style: italic; margin-bottom: 0.8mm; }
     .item-header { gap: 4mm; }
+    @media print { .resume-page { padding: 10mm 12mm !important; } section { margin-bottom: 3mm; } .item { margin-bottom: 2.2mm; } li { margin-bottom: 0.4mm; } }
     .item-date { white-space: nowrap; }
     .control-btn:hover {
       background: #1d4ed8;
@@ -363,7 +364,7 @@
         </div>
         
         <ul>
-          <li>Building a factory reallocation and shipping optimisation recommendation system for a US candy distributor, modelling factory–product assignments to cut shipping cost and lead time.</li>
+          <li>Building a factory reallocation and shipping optimisation recommendation system for a US candy distributor, modelling factory–product assignments to cut shipping cost and lead time (<a href="https://candyoptimizationamlenk.streamlit.app/" target="_blank">Live demo</a> · <a href="https://github.com/Amlenk/nassau-candy-optimization" target="_blank">GitHub</a>).</li>
           <li>Running customer segmentation and churn pattern analysis on 10,000 European retail-banking customers, finding that German customers churn at 32%, about double the rate in France and Spain.</li>
           <li>Built a calibrated LightGBM churn model reaching <strong>0.86 ROC-AUC</strong> and <strong>0.70 PR-AUC</strong> (vs a 0.20 base rate) on out-of-fold predictions, with SHAP drivers and ROI-based retention targeting in a 5-tab Streamlit dashboard (<a href="https://european-banking-churn-analytics-4cqckjnpxsxjgsoedfumfp.streamlit.app/" target="_blank">Live demo</a> · <a href="https://github.com/Amlenk/european-banking-churn-analytics" target="_blank">GitHub</a>).</li>
         </ul>
@@ -386,6 +387,20 @@
           <li>Trained a gradient-boosting model that cut MAE by <strong>22.5%</strong> (1.62 vs 2.08) against a persistence baseline on a two-week held-out window.</li>
           <li>Built an unattended cloud ETL data pipeline (GitHub Actions → Neon Postgres) that ingests fresh data every 30 minutes, plus a 1.88M-row historical backfill.</li>
           <li>Guaranteed train–serve parity and leakage resistance by committing golden baseline metrics to Git before each deploy; 34 pytest tests run in CI.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Nassau Candy: Factory Reallocation &amp; Shipping Optimisation</span>
+            <span class="item-subtitle">| <a href="https://github.com/Amlenk/nassau-candy-optimization" target="_blank">GitHub</a> · <a href="https://candyoptimizationamlenk.streamlit.app/" target="_blank">Live demo</a></span>
+          </div>
+          <span class="item-date">Unified Mentor | 2026</span>
+        </div>
+        <div class="tech">Python, scikit-learn (Gradient Boosting), K-Means, pandas, Streamlit, pytest</div>
+        <ul>
+          <li>Built an end-to-end decision system for a US candy distributor that audits 10,194 orders, predicts shipping lead time and simulates moving every product × region slice to each of 5 factories.</li>
+          <li>Gradient-boosting lead-time model reached <strong>out-of-fold R² 0.64</strong> under leak-free grouped CV (ship mode, not distance, drives lead time); 14 ranked moves on a Speed vs. Profit slider with risk flags cut shipping distance by about <strong>51%</strong>, served in a Streamlit dashboard with 32 pytest checks.</li>
         </ul>
       </div>
     </section>
@@ -505,8 +520,8 @@
       <div class="item">
         <div class="item-header">
           <div>
-            <span class="item-title">Master of Engineering (Mechatronics) – discontinued due to family circumstances</span>
-            <span class="item-subtitle">| The University of Melbourne</span>
+            <span class="item-title">Master of Engineering (Mechatronics)</span>
+            <span class="item-subtitle">| The University of Melbourne · discontinued due to family circumstances</span>
           </div>
           <span class="item-date">Melbourne, Australia | Feb 2020 – Aug 2022</span>
         </div>
@@ -529,11 +544,7 @@
 
     <section style="margin-bottom: 0;">
       <h2>Certifications</h2>
-      <ul>
-        <li><a href="https://www.coursera.org/account/accomplishments/records/F7RNNED6PLLT" target="_blank">AI Fundamentals and the Cloud</a> – Amazon Web Services (Coursera)</li>
-        <li><a href="https://coursera.org/share/faead0fd1d19090fb150b31fd64b8a2d" target="_blank">AI Fundamentals</a> – Google (Coursera)</li>
-        <li>Building with the Claude API – Anthropic (Coursera)</li>
-      </ul>
+      <div class="cert-item"><a href="https://www.coursera.org/account/accomplishments/records/F7RNNED6PLLT" target="_blank">AI Fundamentals and the Cloud</a> – Amazon Web Services (Coursera) &nbsp;·&nbsp; <a href="https://coursera.org/share/faead0fd1d19090fb150b31fd64b8a2d" target="_blank">AI Fundamentals</a> – Google (Coursera) &nbsp;·&nbsp; Building with the Claude API – Anthropic (Coursera)</div>
     </section>
   </div>
 
